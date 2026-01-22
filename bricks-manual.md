@@ -1,7 +1,8 @@
 
-<img width="842" height="596" alt="14" src="https://github.com/user-attachments/assets/7d257e9d-45a1-4b46-886d-5acc674836c4" />
+
 
 ![odoo-48](https://github.com/user-attachments/assets/af5b7653-7057-418e-bab4-f2fcd92c6d70)
+
 <img width="842" height="596" alt="1" src="https://github.com/user-attachments/assets/f6807014-0a81-4489-92eb-609c9c5643f6" />
 <img width="842" height="596" alt="2" src="https://github.com/user-attachments/assets/f1c977a2-2fe0-4a8f-8b67-3c7346750fb7" />
 <img width="842" height="596" alt="3" src="https://github.com/user-attachments/assets/e79b43ef-7151-4afc-a4de-892870cff979" />
@@ -15,18 +16,11 @@
 <img width="842" height="596" alt="11" src="https://github.com/user-attachments/assets/c2f97338-d94b-4599-8c17-9aa14ca5f522" />
 <img width="842" height="596" alt="12" src="https://github.com/user-attachments/assets/09706afb-8cb6-4277-b562-d545afbedfa9" />
 <img width="842" height="596" alt="13" src="https://github.com/user-attachments/assets/e7eabeb4-0928-47d1-8356-b090f75eee02" />
+<img width="842" height="596" alt="14" src="https://github.com/user-attachments/assets/7d257e9d-45a1-4b46-886d-5acc674836c4" />
 <img width="842" height="596" alt="15" src="https://github.com/user-attachments/assets/bde892d1-4d06-42ff-8032-59521f86e125" />
 
 
-
-
-
-
-
-
-
-
-Find the insctruction manual here: :)
+If you want it saved in pdf you can find the instruction manual here: :)
 
 [odoo manual bricks.pdf](https://github.com/user-attachments/files/24802615/odoo.manual.bricks.pdf)
 
