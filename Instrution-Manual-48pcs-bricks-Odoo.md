@@ -3,6 +3,13 @@
 
 ![odoo-48](https://github.com/user-attachments/assets/af5b7653-7057-418e-bab4-f2fcd92c6d70)
 
+If you want it in .pdf format you can find it here: :)
+
+[odoo manual bricks.pdf](https://github.com/user-attachments/files/24802615/odoo.manual.bricks.pdf)
+
+backup link: https://www.odoo.com/odoo/documents/3G-WbaYhR8Cc6Fijs8YSuAo3145fc
+
+
 <img width="842" height="596" alt="1" src="https://github.com/user-attachments/assets/f6807014-0a81-4489-92eb-609c9c5643f6" />
 <img width="842" height="596" alt="2" src="https://github.com/user-attachments/assets/f1c977a2-2fe0-4a8f-8b67-3c7346750fb7" />
 <img width="842" height="596" alt="3" src="https://github.com/user-attachments/assets/e79b43ef-7151-4afc-a4de-892870cff979" />
@@ -20,9 +27,4 @@
 <img width="842" height="596" alt="15" src="https://github.com/user-attachments/assets/bde892d1-4d06-42ff-8032-59521f86e125" />
 
 
-If you want it saved in pdf you can find the instruction manual here: :)
-
-[odoo manual bricks.pdf](https://github.com/user-attachments/files/24802615/odoo.manual.bricks.pdf)
-
-backup link: https://www.odoo.com/odoo/documents/3G-WbaYhR8Cc6Fijs8YSuAo3145fc
 
