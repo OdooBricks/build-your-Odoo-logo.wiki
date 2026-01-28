@@ -2,7 +2,7 @@
   <img
     src="https://github.com/user-attachments/assets/af5b7653-7057-418e-bab4-f2fcd92c6d70"
     alt="Odoo Bricks Logo"
-    width="320"
+    width="700"
   />
 </p>
 
